@@ -212,4 +212,19 @@ body{background:radial-gradient(circle at 12% 4%,rgba(239,207,223,.65),transpare
 .admin-cursor{width:30px;height:30px;border:1px solid #493552;background:rgba(239,207,223,.25);box-shadow:0 0 24px 10px rgba(155,188,245,.4);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:multiply}
 .stat,.panel,.intro,.notice,.login-card{transform-style:preserve-3d;transition:transform .35s,box-shadow .35s}
 .stat:hover,.panel:hover{transform:perspective(1000px) rotateX(1deg) rotateY(-1deg) translateY(-4px)}
-</style><style id="petter-admin-contrast-fix">:root{--ink:#30243a;--muted:#62566d;--cocoa:#493552}.intro h1,.intro p,.intro-note,.panel-head h2,.panel-head p,.stat small,.stat span,.notice,.filters label,.table-wrap th,.table-wrap td,.login-card h2,.login-card p,.login-form label,.backendNotice{color:#30243a}.stat small,.stat span,.intro p,.panel-head p{color:#62566d}input,select,textarea{color:#30243a!important}input::placeholder{color:#71667b!important;opacity:1}.btn,.btn.blue{color:#fff!important}.btn.ghost,.badge,.status-pill{color:#493552!important}</style>
+</style><style id="petter-admin-contrast-fix">:root{--ink:#30243a;--muted:#62566d;--cocoa:#493552}.intro h1,.intro p,.intro-note,.panel-head h2,.panel-head p,.stat small,.stat span,.notice,.filters label,.table-wrap th,.table-wrap td,.login-card h2,.login-card p,.login-form label,.backendNotice{color:#30243a}.stat small,.stat span,.intro p,.panel-head p{color:#62566d}input,select,textarea{color:#30243a!important}input::placeholder{color:#71667b!important;opacity:1}.btn,.btn.blue{color:#fff!important}.btn.ghost,.badge,.status-pill{color:#493552!important}</style><style id="petter-admin-ux-contrast">
+body{color:#30243a!important}
+.intro h1,.intro p,.intro-note,.panel-head h2,.panel-head p,.stat small,.stat span,.notice,.filters label,.table-wrap th,.table-wrap td,.login-card h2,.login-card p,.login-form label,.backendNotice{color:#30243a!important}
+.stat small,.stat span,.intro p,.panel-head p,.notice{color:#62566d!important}
+.panel-head{background:linear-gradient(110deg,rgba(239,207,223,.48),rgba(155,188,245,.35))}
+.filters{background:rgba(239,207,223,.18)}
+.filters input,.filters select,.login-form input{background:#fff!important;color:#30243a!important;border:1px solid rgba(73,53,82,.2)!important}
+.filters input::placeholder,.login-form input::placeholder{color:#71667b!important;opacity:1}
+table th{background:#f2e8f2!important;color:#493552!important;font-weight:700}
+table td{color:#30243a!important}
+.status-pill,.badge{background:#f2e8f2!important;color:#493552!important}
+.btn,.btn.blue{background:#493552!important;color:#fff!important}
+.btn.ghost{background:#fff!important;color:#493552!important}
+.panel,.stat,.notice{border-color:rgba(73,53,82,.13)!important}
+@media(max-width:700px){.intro{display:block}.intro-note{text-align:left;margin-top:12px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.panel-head{align-items:flex-start;flex-direction:column}.filters input{min-width:100%}}
+</style>
