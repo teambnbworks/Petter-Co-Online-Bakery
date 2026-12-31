@@ -355,4 +355,28 @@ body{background:#f7f1fb}
 </style>
 <script>
 (()=>{if(!matchMedia('(pointer:fine)').matches)return;document.querySelectorAll('.section-head,.story-grid,.product-card,.moment-card,.process-card,.custom-panel,.contact-grid,.trust-item,.hero-copy').forEach(el=>{el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(1100px) rotateY('+x*2.8+'deg) rotateX('+(-y*2.5)+'deg) translateZ(2px)'});el.addEventListener('mouseleave',()=>el.style.transform='')})})();
-</script><style id="petter-contrast-fix">:root{--ink:#30243a;--muted:#62566d;--cocoa:#493552}.hero-copy h1,.hero-copy p,.hero-copy .eyebrow{color:#30243a!important;text-shadow:none!important}.section-head h2,.section-head p,.section-title,h2,h3,h4,.story-grid h2,.story-grid h3,.story-grid p,.moment-card h3,.moment-card p,.process-card h3,.process-card p,.trust-item h3,.trust-item p,.custom-panel h2,.custom-panel h3,.custom-panel p,.contact-grid h2,.contact-grid h3,.contact-grid p,.product-card h3,.product-card p,.product-card .price,.footer p,.footer a,.footer h3,.footer h4{color:#30243a}.eyebrow,.section-head .eyebrow,.section-label,.muted,.small-text{color:#5b496b!important}.hero-copy .btn,.btn,.nav-cta,.announcement,.product-card .btn,.custom-panel .btn,.contact-grid .btn{color:#fff!important}.light .btn,.btn.light,.btn.outline{color:#493552!important}section[style*="background"]{color:#30243a}section[style*="background"] p,section[style*="background"] h2,section[style*="background"] h3,section[style*="background"] h4{color:#30243a}input,textarea,select{color:#30243a!important}input::placeholder,textarea::placeholder{color:#71667b!important;opacity:1}</style>
+</script><style id="petter-contrast-fix">:root{--ink:#30243a;--muted:#62566d;--cocoa:#493552}.hero-copy h1,.hero-copy p,.hero-copy .eyebrow{color:#30243a!important;text-shadow:none!important}.section-head h2,.section-head p,.section-title,h2,h3,h4,.story-grid h2,.story-grid h3,.story-grid p,.moment-card h3,.moment-card p,.process-card h3,.process-card p,.trust-item h3,.trust-item p,.custom-panel h2,.custom-panel h3,.custom-panel p,.contact-grid h2,.contact-grid h3,.contact-grid p,.product-card h3,.product-card p,.product-card .price,.footer p,.footer a,.footer h3,.footer h4{color:#30243a}.eyebrow,.section-head .eyebrow,.section-label,.muted,.small-text{color:#5b496b!important}.hero-copy .btn,.btn,.nav-cta,.announcement,.product-card .btn,.custom-panel .btn,.contact-grid .btn{color:#fff!important}.light .btn,.btn.light,.btn.outline{color:#493552!important}section[style*="background"]{color:#30243a}section[style*="background"] p,section[style*="background"] h2,section[style*="background"] h3,section[style*="background"] h4{color:#30243a}input,textarea,select{color:#30243a!important}input::placeholder,textarea::placeholder{color:#71667b!important;opacity:1}</style><style id="petter-final-readable-pass">
+/* Contrast: make every foreground on pale pastel sections readable */
+body{color:#30243a!important}
+.hero-copy,.hero-copy *{color:#30243a!important}
+.hero-copy h1,.hero-copy h2{color:#30243a!important;text-shadow:0 2px 18px rgba(255,255,255,.5)!important}
+.hero-copy .eyebrow,.hero-note,.tiny-stars,.hero-note span{color:#493552!important}
+.section,.section-inner,.section-head,.section-head *,.story-grid,.story-grid *,.moments,.moment-grid,.moment-card,.moment-copy,.moment-copy *,.process,.process-grid,.process-card,.process-card *,.custom,.custom-panel,.custom-panel *,.contact,.contact-grid,.contact-copy,.contact-card,.contact-card *,.location,.location *{color:#30243a}
+.section-kicker,.moment-label,.process-card small,.product-category,.product-meta,.product-card .category,.product-card .tag{color:#5b496b!important}
+.section-head h2,.section-head p,.section h2,.section h3,.section p,.moment-copy h3,.moment-copy p,.process-card h3,.process-card p,.custom-panel h2,.custom-panel p,.contact-copy h2,.contact-copy p,.contact-card h3,.contact-card p,.location h2,.location p{color:#30243a!important}
+.product-grid{gap:24px}
+.product-card{background:linear-gradient(160deg,#fff 0%,#fff8fc 100%)!important;border:1px solid rgba(73,53,82,.14)!important;box-shadow:0 18px 42px rgba(73,53,82,.12)!important;padding:12px!important}
+.product-card h3,.product-card .product-title,.product-card p,.product-card .price,.product-card .product-price{color:#30243a!important}
+.product-card h3,.product-card .product-title{font-size:18px!important;line-height:1.25!important;font-weight:700!important}
+.product-card p{font-size:12px!important;line-height:1.65!important;color:#62566d!important}
+.product-card .price,.product-card .product-price{font-weight:700!important;font-size:15px!important}
+.product-card .btn{background:#493552!important;color:white!important}
+.product-card img{transition:transform .6s cubic-bezier(.2,.8,.2,1);border-radius:18px}
+.product-card:hover img{transform:scale(1.045)}
+.custom-panel{background:linear-gradient(120deg,#9bbcf5,#efcfdf)!important}
+.custom-panel h2,.custom-panel p,.custom-panel *{color:#30243a!important}
+.custom-panel .btn{background:#493552!important;color:#fff!important}
+.footer{color:#fff!important}.footer *{color:rgba(255,255,255,.88)!important}.footer a:hover{color:#efcfdf!important}
+.nav-links a,.brand-copy small{color:#493552!important}
+.btn,.nav-cta{color:#fff!important}.btn.outline,.btn.light{color:#493552!important}
+</style>
