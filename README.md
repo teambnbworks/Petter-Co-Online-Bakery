@@ -44,7 +44,7 @@ The SQL grants public visitors only INSERT access for pending website orders. It
 
 ## GitHub Pages
 
-The included workflow publishes the static concept from the `main` branch to GitHub Pages. In repository Settings → Pages, choose **GitHub Actions** as the build/deployment source if GitHub has not enabled it automatically. After the Actions run succeeds, the workflow summary contains the site URL. The public admin page is not a substitute for access control; Supabase Auth and RLS protect the order data.
+The included workflow publishes the static concept from the `main` branch to GitHub Pages. The first workflow attempt was blocked because the connected GitHub integration cannot create the repository's Pages site. The repository owner must open Settings → Pages and choose **GitHub Actions** as the build/deployment source once. After that, pushes to `main` run the workflow and the Actions summary contains the site URL. The public admin page is not a substitute for access control; Supabase Auth and RLS protect the order data.
 
 ## Before showing this as an official live bakery site
 
