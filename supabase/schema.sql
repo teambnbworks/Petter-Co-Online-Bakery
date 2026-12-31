@@ -33,6 +33,22 @@ create index if not exists petter_orders_created_at_idx
 create index if not exists petter_orders_status_created_at_idx
   on public.petter_orders (status, created_at desc);
 
+-- Enable the table for the dashboard's live order refresh channel when the
+-- Supabase Realtime publication exists in this project.
+do $
+begin
+  if exists (select 1 from pg_publication where pubname = 'supabase_realtime')
+     and not exists (
+       select 1 from pg_publication_tables
+       where pubname = 'supabase_realtime'
+         and schemaname = 'public'
+         and tablename = 'petter_orders'
+     ) then
+    alter publication supabase_realtime add table public.petter_orders;
+  end if;
+end
+$;
+
 alter table public.petter_orders enable row level security;
 
 -- Explicit grants: unauthenticated visitors can INSERT only.
