@@ -68,7 +68,6 @@ a,button,input,select,textarea{cursor:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 </style>
-
 <style id="petter-brand-refresh">
 :root{--blue:#9bbcf5;--blue-deep:#7fa8e9;--pink:#efcfdf;--pink-soft:#fff0f7;--cream:#fff8fb;--paper:#fffdfd;--ink:#30283a;--cocoa:#493552;--muted:#766c80;--line:rgba(73,53,82,.16);--shadow:0 24px 80px rgba(64,55,92,.18)}
 body{background:#f7f1fb}
@@ -90,192 +89,56 @@ body{background:#f7f1fb}
 .cake-spark{color:#493552;text-shadow:0 0 18px rgba(239,207,223,.8)}
 @media(max-width:700px){.hero{background-attachment:scroll;padding:70px 5%}.hero-copy h1{font-size:clamp(45px,13vw,72px)}.brand img{width:44px;height:44px}}
 </style>
-<style id="petter-contrast-fix">:root{--ink:#30243a;--muted:#62566d;--cocoa:#493552}.hero-copy h1,.hero-copy p,.hero-copy .eyebrow{color:#30243a!important;text-shadow:none!important}.section-head h2,.section-head p,.section-title,h2,h3,h4,.story-grid h2,.story-grid h3,.story-grid p,.moment-card h3,.moment-card p,.process-card h3,.process-card p,.trust-item h3,.trust-item p,.custom-panel h2,.custom-panel h3,.custom-panel p,.contact-grid h2,.contact-grid h3,.contact-grid p,.product-card h3,.product-card p,.product-card .price,.footer p,.footer a,.footer h3,.footer h4{color:#30243a}.eyebrow,.section-head .eyebrow,.section-label,.muted,.small-text{color:#5b496b!important}.hero-copy .btn,.btn,.nav-cta,.announcement,.product-card .btn,.custom-panel .btn,.contact-grid .btn{color:#fff!important}.light .btn,.btn.light,.btn.outline{color:#493552!important}section[style*="background"]{color:#30243a}section[style*="background"] p,section[style*="background"] h2,section[style*="background"] h3,section[style*="background"] h4{color:#30243a}input,textarea,select{color:#30243a!important}input::placeholder,textarea::placeholder{color:#71667b!important;opacity:1}</style>
-<style id="petter-final-readable-pass">
-/* Contrast: make every foreground on pale pastel sections readable */
-body{color:#30243a!important}
-.hero-copy,.hero-copy *{color:#30243a!important}
-.hero-copy h1,.hero-copy h2{color:#30243a!important;text-shadow:0 2px 18px rgba(255,255,255,.5)!important}
-.hero-copy .eyebrow,.hero-note,.tiny-stars,.hero-note span{color:#493552!important}
-.section,.section-inner,.section-head,.section-head *,.story-grid,.story-grid *,.moments,.moment-grid,.moment-card,.moment-copy,.moment-copy *,.process,.process-grid,.process-card,.process-card *,.custom,.custom-panel,.custom-panel *,.contact,.contact-grid,.contact-copy,.contact-card,.contact-card *,.location,.location *{color:#30243a}
-.section-kicker,.moment-label,.process-card small,.product-category,.product-meta,.product-card .category,.product-card .tag{color:#5b496b!important}
-.section-head h2,.section-head p,.section h2,.section h3,.section p,.moment-copy h3,.moment-copy p,.process-card h3,.process-card p,.custom-panel h2,.custom-panel p,.contact-copy h2,.contact-copy p,.contact-card h3,.contact-card p,.location h2,.location p{color:#30243a!important}
-.product-grid{gap:24px}
-.product-card{background:linear-gradient(160deg,#fff 0%,#fff8fc 100%)!important;border:1px solid rgba(73,53,82,.14)!important;box-shadow:0 18px 42px rgba(73,53,82,.12)!important;padding:12px!important}
-.product-card h3,.product-card .product-title,.product-card p,.product-card .price,.product-card .product-price{color:#30243a!important}
-.product-card h3,.product-card .product-title{font-size:18px!important;line-height:1.25!important;font-weight:700!important}
-.product-card p{font-size:12px!important;line-height:1.65!important;color:#62566d!important}
-.product-card .price,.product-card .product-price{font-weight:700!important;font-size:15px!important}
-.product-card .btn{background:#493552!important;color:white!important}
-.product-card img{transition:transform .6s cubic-bezier(.2,.8,.2,1);border-radius:18px}
-.product-card:hover img{transform:scale(1.045)}
-.custom-panel{background:linear-gradient(120deg,#9bbcf5,#efcfdf)!important}
-.custom-panel h2,.custom-panel p,.custom-panel *{color:#30243a!important}
-.custom-panel .btn{background:#493552!important;color:#fff!important}
-.footer{color:#fff!important}.footer *{color:rgba(255,255,255,.88)!important}.footer a:hover{color:#efcfdf!important}
-.nav-links a,.brand-copy small{color:#493552!important}
-.btn,.nav-cta{color:#fff!important}.btn.outline,.btn.light{color:#493552!important}
+<style id="petter-2027-legibility">
+/* Original approved Petter.Co blush / powder-blue visual system preserved. */
+:root{--ink:#30243a;--muted:#51465b;--cocoa:#493552}
+.hero-copy h1,.hero-copy h1 em{color:#30243a!important;text-shadow:0 2px 14px rgba(255,255,255,.5)!important}
+.hero-copy>p,.hero-copy .eyebrow,.hero-note,.tiny-stars{color:#493552!important}
+.story-copy .eyebrow{color:#493552!important;font-size:12px!important;letter-spacing:.18em!important}
+.story-copy h2{color:#30243a!important;font-size:clamp(40px,4.6vw,62px)!important;line-height:1.08!important}
+.story-copy p{color:#493552!important;font-size:15px!important;line-height:1.85!important;margin:0 0 15px!important}
+.story-point{background:rgba(255,255,255,.72)!important}.story-point b{color:#30243a!important;font-size:18px!important}
+.story-point small{color:#51465b!important;font-size:13px!important;line-height:1.7!important}
+.story-copy .btn.outline{color:#493552!important;border-color:#493552!important}
+.section-head .section-kicker{color:#493552!important;font-size:12px!important;letter-spacing:.2em!important}
+.section-head h2{color:#30243a!important;font-size:clamp(38px,4.8vw,62px)!important;line-height:1.08!important}
+.section-head p{color:#493552!important;font-size:15px!important;line-height:1.8!important}
+.filter-btn{font-size:12px!important;color:#493552!important}.filter-btn.active,.filter-btn:hover{background:#493552!important;border-color:#493552!important;color:#fff!important}
+.price-note{font-size:11px!important;color:#62566d!important}
+#productGrid .product-card{background:rgba(255,255,255,.88)!important;border:1px solid rgba(73,53,82,.12)!important;box-shadow:0 16px 38px rgba(73,53,82,.09)!important}
+#productGrid .product-category,#productGrid .product-tag{color:#51405d!important;font-size:10px!important;font-weight:700!important}
+#productGrid .product-meta h3{color:#30243a!important;font-size:19px!important;line-height:1.3!important}
+#productGrid .product-desc{color:#51465b!important;font-size:13px!important;line-height:1.65!important;min-height:42px}
+#productGrid .product-price{color:#30243a!important;font-size:14px!important}#productGrid .product-price small{color:#62566d!important;font-size:10px!important}
+#productGrid .product-link{color:#493552!important;font-size:11px!important}
+.moments .section-head .section-kicker,.moments .section-head h2,.moments .section-head p{color:#30243a!important}
+.moments .moment-card:after{background:linear-gradient(0deg,rgba(35,23,43,.78),rgba(35,23,43,.08) 76%)!important}
+.moment-copy,.moment-copy small,.moment-copy h3{color:#fff!important;text-shadow:0 2px 10px rgba(0,0,0,.62)!important}
+.moment-copy small{font-size:11px!important;opacity:1!important;font-weight:700!important}.moment-copy h3{font-size:clamp(22px,2vw,30px)!important;line-height:1.2!important}
+.process .section-head .section-kicker,.process .section-head h2,.process .section-head p{color:#30243a!important}
+.process-card{background:linear-gradient(150deg,rgba(255,255,255,.95),rgba(245,236,246,.78))!important;border-color:rgba(73,53,82,.12)!important}
+.process-number{background:#493552!important;color:#fff!important}.process-card h3{color:#30243a!important;font-size:23px!important}
+.process-card p{color:#51465b!important;font-size:14px!important;line-height:1.8!important}
+.custom-panel{background:linear-gradient(120deg,rgba(166,192,243,.96),rgba(244,219,230,.96))!important}
+.custom-panel .section-kicker,.custom-panel h2,.custom-panel p{color:#30243a!important;text-shadow:none!important}
+.custom-panel .section-kicker{font-size:12px!important}.custom-panel h2{font-size:clamp(34px,4vw,52px)!important}
+.custom-panel p{font-size:15px!important;line-height:1.8!important}.custom-panel .btn{background:#493552!important;color:#fff!important}
+.contact-copy .eyebrow,.contact-copy h2,.contact-copy p,.contact-card h3,.contact-row,.contact-row strong,.contact-row a{color:#30243a!important}
+.contact-copy h2{font-size:clamp(36px,4vw,56px)!important}.contact-copy p{font-size:15px!important;line-height:1.85!important;color:#493b50!important}
+.contact-card{background:rgba(255,255,255,.84)!important;border-color:rgba(73,53,82,.12)!important}
+.contact-card h3{font-size:25px!important}.contact-row{font-size:13px!important;line-height:1.7!important;border-color:rgba(73,53,82,.13)!important}
+.contact-row strong{font-size:14px!important}.trust-item{color:#493552!important;font-size:12px!important}
+.trust-item b{color:#30243a!important}.nav-links{font-size:12px!important}
+.nav-links a,.brand-copy strong,.brand-copy small{color:#493552!important}.btn,.nav-cta{font-size:11px!important}
+.footer{background:#4a3942!important;color:rgba(255,255,255,.86)!important}.footer *{color:rgba(255,255,255,.9)!important}
+.footer h4,.footer-brand b{color:#fff!important}.footer p,.footer a{font-size:12px!important}
+@media(max-width:700px){.story-copy h2,.section-head h2{font-size:clamp(35px,9vw,46px)!important}
+.story-copy p,.section-head p,.process-card p,.custom-panel p,.contact-copy p{font-size:14px!important}
+#productGrid{grid-template-columns:repeat(2,minmax(0,1fr))}#productGrid .product-photo{height:180px}
+#productGrid .product-meta h3{font-size:16px!important}#productGrid .product-desc{font-size:11px!important}
+.moments-grid{grid-template-columns:1fr 1fr}.moment-card{min-height:340px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important}}
 </style>
-<style id="petter-accessibility-readability">
-/* Strong readable type on all pale backgrounds; image-overlay cards retain white type */
-:root{--ink:#30243a;--muted:#62566d;--cocoa:#493552;--blue-deep:#5d76ae}
-body{font-size:16px;color:#30243a}
-.hero-copy h1,.hero h1,.hero h1 em{color:#30243a!important;text-shadow:0 2px 16px rgba(255,255,255,.7)!important}
-.hero-copy>p,.hero-note,.hero-note span,.tiny-stars,.eyebrow{color:#493552!important}
-.section-head .section-kicker,.section-kicker{color:#493552!important;font-size:12px!important}
-.section-head h2,.story-copy h2,.contact-copy h2{color:#30243a!important}
-.section-head p,.story-copy p,.story-point small,.process-card p,.contact-copy p{color:#493552!important;font-size:16px!important;line-height:1.8!important}
-.story-point b,.process-card h3,.contact-card h3,.contact-row strong{color:#30243a!important}
-.story-point small{font-size:14px!important}
-.trust-item{color:#493552!important;font-size:13px!important}.trust-item b{color:#30243a!important}
-.filter-btn{font-size:13px!important;color:#493552!important}.filter-btn.active,.filter-btn:hover{background:#493552!important;color:#fff!important}
-.price-note{font-size:12px!important;color:#62566d!important}
-.product-category,.product-tag{font-size:11px!important;color:#493552!important}
-.product-meta h3{font-size:clamp(18px,1.5vw,23px)!important;color:#30243a!important;line-height:1.3!important}
-.product-desc{font-size:14px!important;line-height:1.65!important;color:#493552!important;min-height:46px}
-.product-price{font-size:15px!important;color:#30243a!important}.product-price small{font-size:11px!important;color:#62566d!important}
-.product-link{font-size:12px!important;color:#493552!important}
-.moment-copy,.moment-copy *{color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.4)}
-.moment-copy small{font-size:12px!important;opacity:1!important}.moment-copy h3{font-size:clamp(23px,2vw,32px)!important}
-.process-number{background:#493552!important;color:#fff!important}.process-card h3{font-size:26px!important}.process-card p{font-size:15px!important}
-.custom-panel{background:linear-gradient(120deg,#9bbcf5,#efcfdf)!important}.custom-panel h2,.custom-panel p,.custom-panel .eyebrow{color:#30243a!important}.custom-panel p{font-size:16px!important}.custom-panel .btn{background:#493552!important;color:#fff!important}
-.contact-row{font-size:14px!important;color:#493552!important}.contact-row strong{font-size:16px!important}.contact-copy p{font-size:16px!important}
-.footer{background:#493552!important}.footer,.footer *{color:#fff!important}.footer p,.footer a{color:rgba(255,255,255,.88)!important;font-size:13px!important}.footer h4{font-size:12px!important}
-.btn,.nav-cta{font-size:12px!important}.nav-links{font-size:13px!important}.brand-copy small{font-size:10px!important}
-@media(max-width:700px){.section{padding:70px 5%}.section-head p,.story-copy p,.process-card p,.custom-panel p,.contact-copy p{font-size:15px!important}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-photo{height:190px}.product-meta h3{font-size:17px!important}.product-desc{font-size:12px!important}.moments-grid{grid-template-columns:1fr}.moment-card{min-height:350px}.story-point{padding:14px}.hero-copy h1{font-size:clamp(46px,12vw,75px)}}
-</style>
-<style id="petter-real-contrast-fix">
-/* This stylesheet is intentionally inside <head>. Strong, section-specific contrast. */
-:root{--ink:#30243a;--muted:#51465b;--cocoa:#493552;--blue-deep:#526eaa;--cream:#fbf6fa;--paper:#fffafd}
-html body{color:#30243a!important;font-family:"DM Sans",sans-serif}
-html body .hero{background:linear-gradient(120deg,#fff5f8 0%,#f4e9f4 52%,#e6efff 100%)!important}
-html body .hero h1,html body .hero h1 em{color:#30243a!important;text-shadow:none!important}
-html body .hero-copy>p,html body .hero-copy .eyebrow,html body .hero-note,html body .hero-note span,html body .tiny-stars{color:#493552!important}
-html body .hero-copy .btn{color:#fff!important}
-html body .hero-copy .btn.outline{color:#493552!important}
-
-/* Story / The Petter.Co feeling */
-html body section.story{background:linear-gradient(120deg,#f8eaf0 0%,#fffafd 52%,#edf2ff 100%)!important;color:#30243a!important}
-html body section.story .story-copy,
-html body section.story .story-copy .eyebrow,
-html body section.story .story-copy h2,
-html body section.story .story-copy p,
-html body section.story .story-point b,
-html body section.story .story-point small{color:#30243a!important}
-html body section.story .story-copy .eyebrow{font-size:13px!important;font-weight:700!important;letter-spacing:.18em}
-html body section.story .story-copy h2{font-size:clamp(42px,5vw,66px)!important;line-height:1.08!important}
-html body section.story .story-copy p{font-size:17px!important;line-height:1.9!important;color:#493b50!important;margin:0 0 18px!important}
-html body section.story .story-point{background:rgba(255,255,255,.88)!important;border:1px solid rgba(73,53,82,.12)!important}
-html body section.story .story-point b{font-size:19px!important}
-html body section.story .story-point small{font-size:14px!important;line-height:1.7!important;color:#51465b!important}
-html body section.story .story-copy .btn.outline{color:#493552!important;border-color:#493552!important}
-
-/* Collection heading and dynamic product cards */
-html body section.shop{background:#fbf7fb!important;color:#30243a!important}
-html body section.shop .section-head .section-kicker,
-html body section.shop .section-head h2,
-html body section.shop .section-head p{color:#30243a!important}
-html body section.shop .section-head .section-kicker{font-size:13px!important;letter-spacing:.18em!important}
-html body section.shop .section-head h2{font-size:clamp(40px,5vw,64px)!important;line-height:1.08!important}
-html body section.shop .section-head p{font-size:17px!important;line-height:1.8!important;color:#51465b!important}
-html body section.shop .price-note{font-size:12px!important;color:#51465b!important}
-html body section.shop .filter-btn{font-size:13px!important;color:#493552!important}
-html body section.shop .filter-btn.active,
-html body section.shop .filter-btn:hover{background:#493552!important;border-color:#493552!important;color:#fff!important}
-html body section.shop #productGrid .product-card{background:#fff!important;border:1px solid rgba(73,53,82,.14)!important;box-shadow:0 14px 35px rgba(73,53,82,.1)!important}
-html body section.shop #productGrid .product-category,
-html body section.shop #productGrid .product-tag{color:#493552!important;font-size:11px!important;font-weight:700!important}
-html body section.shop #productGrid .product-meta h3{color:#30243a!important;font-size:clamp(18px,1.5vw,22px)!important;line-height:1.3!important}
-html body section.shop #productGrid .product-desc{color:#51465b!important;font-size:14px!important;line-height:1.7!important;min-height:48px}
-html body section.shop #productGrid .product-price{color:#30243a!important;font-size:15px!important;font-weight:700!important}
-html body section.shop #productGrid .product-price small{color:#62566d!important;font-size:11px!important}
-html body section.shop #productGrid .product-link{color:#493552!important;font-size:12px!important;font-weight:700!important}
-
-/* Moments: section headings dark on pale background; text over cake photos white */
-html body section.moments{background:linear-gradient(145deg,#eaf0ff 0%,#fff9fc 55%,#f8eaf0 100%)!important}
-html body section.moments .section-head .section-kicker,
-html body section.moments .section-head h2,
-html body section.moments .section-head p{color:#30243a!important}
-html body section.moments .section-head .section-kicker{font-size:13px!important}
-html body section.moments .section-head h2{font-size:clamp(40px,5vw,64px)!important;line-height:1.08!important}
-html body section.moments .section-head p{font-size:17px!important;line-height:1.8!important;color:#51465b!important}
-html body section.moments .moment-copy,
-html body section.moments .moment-copy small,
-html body section.moments .moment-copy h3{color:#fff!important;text-shadow:0 2px 10px rgba(0,0,0,.72)!important}
-html body section.moments .moment-copy small{font-size:12px!important;font-weight:700!important;opacity:1!important}
-html body section.moments .moment-copy h3{font-size:clamp(23px,2vw,32px)!important;line-height:1.2!important}
-
-/* Process / Choose. Personalise. Celebrate. */
-html body section.process{background:#fffafd!important;color:#30243a!important}
-html body section.process .section-head .section-kicker,
-html body section.process .section-head h2,
-html body section.process .section-head p{color:#30243a!important}
-html body section.process .section-head h2{font-size:clamp(40px,5vw,64px)!important}
-html body section.process .section-head p{font-size:17px!important;line-height:1.8!important;color:#51465b!important}
-html body section.process .process-card{background:#fff!important;border:1px solid rgba(73,53,82,.14)!important;box-shadow:0 15px 38px rgba(73,53,82,.09)!important}
-html body section.process .process-number{background:#493552!important;color:#fff!important}
-html body section.process .process-card h3{color:#30243a!important;font-size:25px!important}
-html body section.process .process-card p{color:#51465b!important;font-size:15px!important;line-height:1.8!important}
-
-/* Custom cake & contact */
-html body section.custom{background:#fffafd!important}
-html body section.custom .custom-panel{background:linear-gradient(120deg,#a8c3f4 0%,#f0cfdf 100%)!important}
-html body section.custom .custom-panel .section-kicker,
-html body section.custom .custom-panel h2,
-html body section.custom .custom-panel p{color:#30243a!important;text-shadow:none!important}
-html body section.custom .custom-panel .section-kicker{font-size:13px!important}
-html body section.custom .custom-panel h2{font-size:clamp(38px,4.5vw,58px)!important;line-height:1.1!important}
-html body section.custom .custom-panel p{font-size:17px!important;line-height:1.8!important}
-html body section.custom .custom-panel .btn{background:#493552!important;color:#fff!important}
-html body section.contact{background:#f8f3fa!important;color:#30243a!important}
-html body section.contact .contact-copy .eyebrow,
-html body section.contact .contact-copy h2,
-html body section.contact .contact-copy p,
-html body section.contact .contact-card h3,
-html body section.contact .contact-row,
-html body section.contact .contact-row strong,
-html body section.contact .contact-row a{color:#30243a!important}
-html body section.contact .contact-copy h2{font-size:clamp(40px,4.5vw,60px)!important}
-html body section.contact .contact-copy p{font-size:17px!important;line-height:1.9!important;color:#493b50!important}
-html body section.contact .contact-card{background:#fff!important;border:1px solid rgba(73,53,82,.14)!important}
-html body section.contact .contact-card h3{font-size:27px!important}
-html body section.contact .contact-row{font-size:15px!important;line-height:1.7!important;border-color:rgba(73,53,82,.14)!important}
-html body section.contact .contact-row strong{font-size:16px!important}
-
-/* Shared type sizes and footer contrast */
-html body .trust-strip{background:#fff!important}
-html body .trust-item,html body .trust-item b{color:#30243a!important;font-size:14px!important}
-html body .nav-links a,html body .brand-copy strong,html body .brand-copy small{color:#493552!important}
-html body .nav-links{font-size:13px!important}
-html body .btn,html body .nav-cta{font-size:12px!important}
-html body footer.footer{background:#493552!important;color:#fff!important}
-html body footer.footer *{color:#fff!important}
-html body footer.footer p,html body footer.footer a{font-size:13px!important;color:rgba(255,255,255,.9)!important}
-html body footer.footer h4{font-size:12px!important}
-
-/* Make body copy comfortably readable throughout */
-html body p{font-size:16px;line-height:1.75}
-@media(max-width:700px){
- html body .section{padding:72px 5%!important}
- html body section.story .story-copy h2,
- html body section.shop .section-head h2,
- html body section.moments .section-head h2,
- html body section.process .section-head h2{font-size:clamp(36px,10vw,48px)!important}
- html body section.story .story-copy p,
- html body section.shop .section-head p,
- html body section.moments .section-head p,
- html body section.process .section-head p,
- html body section.custom .custom-panel p,
- html body section.contact .contact-copy p{font-size:15px!important}
- html body section.shop #productGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
- html body section.shop #productGrid .product-photo{height:190px}
- html body section.shop #productGrid .product-meta h3{font-size:16px!important}
- html body section.shop #productGrid .product-desc{font-size:12px!important}
- html body section.moments .moments-grid{grid-template-columns:1fr}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-
 </head>
 <body>
 <div class="announcement"><span>✦ A little sweetness, made in Johor Bahru · Freshly prepared for your moments ✦</span></div>
@@ -538,5 +401,8 @@ document.querySelectorAll('.product-card,.moment-card,.process-card').forEach(el
 })();
 </script>
 
+<script>
+(()=>{if(!matchMedia('(pointer:fine)').matches)return;document.querySelectorAll('.section-head,.story-grid,.product-card,.moment-card,.process-card,.custom-panel,.contact-grid,.trust-item,.hero-copy').forEach(el=>{el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(1100px) rotateY('+x*2.8+'deg) rotateX('+(-y*2.5)+'deg) translateZ(2px)'});el.addEventListener('mouseleave',()=>el.style.transform='')})})();
+</script>
 </body>
 </html>
