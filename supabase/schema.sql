@@ -6,7 +6,7 @@ create extension if not exists pgcrypto;
 
 create table if not exists public.petter_orders (
   id uuid primary key default gen_random_uuid(),
-  order_code text not null unique,
+  order_code text not null unique default ('PT-' || upper(substr(replace(gen_random_uuid()::text, '-', ''), 1, 8))),
   created_at timestamptz not null default now(),
   status text not null default 'pending'
     check (status in ('pending','confirmed','preparing','ready','completed','cancelled')),
@@ -72,7 +72,8 @@ create policy "Public can submit pending order requests"
 -- Admin accounts are created by the project owner in Supabase Auth.
 -- Set app_metadata.role = 'petter_admin' on the approved user.
 -- Do not use user_metadata for authorization; users can edit it themselves.
-grant select, update on table public.petter_orders to authenticated;
+grant select on table public.petter_orders to authenticated;
+grant update (status) on table public.petter_orders to authenticated;
 
 drop policy if exists "Petter admins can read orders" on public.petter_orders;
 create policy "Petter admins can read orders"
