@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#a6c0f3"><title>Petter.Co · Order Studio</title>
+<link rel="icon" type="image/webp" href="data:image/webp;base64,UklGRmYFAABXRUJQVlA4WAoAAAAgAAAAlQAAlQAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGwAZQAgAEkAbgBjAC4AIAAyADAAMAAxADZWUDggeAMAAFAUAJ0BKpYAlgA+bTaYSSQjIqEjlGiggA2JZ27hdUv4Qf/1hwt6CNtfuRt6Z9ADpen3w6N7FZV3B7SWkqVj7R1Y+0dWPtHVj7R1XJdLNLeO6LFUkag6jykKCO1e/r4MrTpRztgxA1je2TqQOaOYQZNJLsQCR2Mnx2hk6CeLGAgmkrnMVuoHeSBNetNPnDO+faDP0QaV1vWY+1mB9F9o6sfaOrH2jqx9o6sfAAD+/urD//EOfQ59DmYz/QrQPWUXgAJJSvTq3BtHc2j/Y+NJhCosqyDMgE3OXGuEV+Zk74tRNlc2N12JRKFtB/1+MVyfEzSUvPkF11vuzgFnY4gs2Hr0o00sPn+++woHe8XdoEveAkpU6FIH9eHfNs7JRdR4t1JskpBUun/Rng8tOSSSPNXkOsw3PYhnEKwCX1fvFWfV36oLhqK22e9lNdUnFuLJhROp/WImqOrR58JLt4y/pYPFVzoz6BOx+f7M0Yw15c4X1zRNRBPkU+VD1oAq9DvGX7DwcihgxonfyG1MExv0zeTXdy0p4Uqi9N7IjoNZtpMz0WV8IuCdIDatBBgQS+1rnc7mVdghCU10wuFXSxCKeFJA8YS1C/zIO9vSEmpPB5luFMl6UIK8X8dXw01WK9nGJ0XIneMF6hBedb1355cdk3G/wsnV90tw6kK32ZiF2L4ocDMH7AWOBFKBFH2fDu6PCDXuTdzrghkamPK3KDgUPmYMKKZfXI/ua1Ln9DZ13/LEPqX38EY/dEYqheLjtu5asp0FTj5iVj9sCJo1rhMtGP+xPUqMrfRZv4mPCSKXSUn58UxIaphL5lJ7XtYEZsaDzgpjv9LofBcKB0ABTT6TU7Lj4roUNSWlrcApgONVmxe6codo8fGD+NUR2rVwaQ2NPo4dpA0DuPQMDC+n06eHIA6s7QnIdsj5R6H1wXzfTGktYOFa0ca+Zo1AtjZV3ggdHeUJj2xSKRVnRCGpMHfhu7bsbcPUClSGC5GrJSsWtuKVmbBmqpBHJXKcwZDQ6dW2aBG3jc7m9DPR2/K7ewcdOtUwZAoZ0p4/U4x6BTxWKwqCNSXYYYiz57iZFKFNyjBOyjgPg3YuPu1jcUBfMHFB6bukEMXDkNCJClo3OIxprSOjCknc8xugYv+XnvYWgb/lkkQSV35BbTMesNfoDbxggrfxOEkAAAAAAA==">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -53,12 +54,12 @@
 
 <div class="backdrop" id="drawerBackdrop"></div>
 <aside class="detail-drawer" id="detailDrawer"><div class="drawer-head"><h2 id="detailTitle">Order details</h2><button class="btn ghost small" id="detailClose">Close ×</button></div><div class="drawer-body" id="detailBody"></div></aside>
-<script src="./config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0"></script>
+
 <script>
 (function(){
 "use strict";
 var config=window.PETTER_CONFIG||{};
-var configured=!!(window.supabase&&config.supabaseUrl&&config.supabasePublishableKey&&config.supabaseUrl.indexOf("YOUR-")===-1&&config.supabasePublishableKey.indexOf("REPLACE")===-1);
+var configured=false; // Backend deliberately disabled for this client demo.
 var sb=configured?window.supabase.createClient(config.supabaseUrl,config.supabasePublishableKey):null;
 var orders=[],session=null,channel=null,active=null,demo=!configured;
 var $=function(id){return document.getElementById(id);};
@@ -88,8 +89,9 @@ function render(){
  $("emptyOrders").hidden=list.length>0;
  list.forEach(function(o){
   var tr=document.createElement("tr");
-  var preview=o.preview_only?'<div class="sample-note">SAMPLE · NOT REAL</div>':"";
-  tr.innerHTML='<td><span class="order-id">'+esc(o.order_code||String(o.id||"").slice(0,8))+'</span>'+preview+'</td><td class="customer"><b>'+esc(o.customer_name)+'</b><small>'+esc(o.customer_phone)+'</small></td><td>'+esc(formatDate(o.delivery_date))+'<br><small style="color:#9a919c">'+esc(o.delivery_slot||"")+'</small></td><td>'+money(o.total_reference)+'</td><td>'+statusPill(o.status)+'</td><td><div class="row-actions"><button class="detail-btn" data-open="'+esc(o.id||o.order_code)+'">Details</button><select class="status-select" data-status="'+esc(o.id||o.order_code)+'" '+(demo?'disabled':'')+'><option value="">Change…</option>'+["pending","confirmed","preparing","ready","completed","cancelled"].map(function(s){return '<option value="'+s+'" '+(o.status===s?'selected':'')+'>'+s+'</option>';}).join("")+'</select></div></td>';
+  var isSample=(o.order_code||"").indexOf("SAMPLE-")===0;
+  var preview=isSample?'<div class="sample-note">SAMPLE · NOT REAL</div>':(o.preview_only?'<div class="sample-note">LOCAL PREVIEW · NOT SENT</div>':"");
+  tr.innerHTML='<td><span class="order-id">'+esc(o.order_code||String(o.id||"").slice(0,8))+'</span>'+preview+'</td><td class="customer"><b>'+esc(o.customer_name)+'</b><small>'+esc(o.customer_phone)+'</small></td><td>'+esc(formatDate(o.delivery_date))+'<br><small style="color:#9a919c">'+esc(o.delivery_slot||"")+'</small></td><td>'+money(o.total_reference)+'</td><td>'+statusPill(o.status)+'</td><td><div class="row-actions"><button class="detail-btn" data-open="'+esc(o.id||o.order_code)+'">Details</button><select class="status-select" data-status="'+esc(o.id||o.order_code)+'" '+''+'><option value="">Change…</option>'+["pending","confirmed","preparing","ready","completed","cancelled"].map(function(s){return '<option value="'+s+'" '+(o.status===s?'selected':'')+'>'+s+'</option>';}).join("")+'</select></div></td>';
   body.appendChild(tr);
  });
  body.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",function(){openDetail(findOrder(b.dataset.open));});});
@@ -108,16 +110,40 @@ function openDetail(o){
  '<div class="detail-block"><h3>Order summary</h3><div class="detail-grid"><div><small>Reference total</small><strong>'+money(o.total_reference)+'</strong></div><div><small>Received</small><strong>'+esc(formatDate(o.created_at))+'</strong></div><div style="grid-column:1/-1"><small>Customer notes</small><strong>'+esc(o.order_note||"No notes")+'</strong></div></div></div>'+
  (demo?'<div class="notice warn">This is sample data only. Status updates are disabled in preview mode.</div>':'<div class="drawer-actions"><select class="status-select" id="detailStatus"><option value="">Update status…</option>'+["pending","confirmed","preparing","ready","completed","cancelled"].map(function(s){return '<option value="'+s+'" '+(o.status===s?'selected':'')+'>'+s+'</option>';}).join("")+'</select><button class="btn small" id="saveStatus">Save status</button></div>');
  $("detailDrawer").classList.add("open");$("drawerBackdrop").classList.add("open");
- if(!demo){$("saveStatus").addEventListener("click",function(){var v=$("detailStatus").value;if(v)updateStatus(o.id,v);});}
+ $("saveStatus").addEventListener("click",function(){var v=$("detailStatus").value;if(v)updateStatus(o.id||o.order_code,v);});
 }
 function closeDetail(){$("detailDrawer").classList.remove("open");$("drawerBackdrop").classList.remove("open");}
 async function updateStatus(id,status){
- if(demo)return;var b=await sb.from("petter_orders").update({status:status}).eq("id",id).select("*").single();
+ if(demo){
+  var localOrder=findOrder(id);
+  if(!localOrder) return;
+  localOrder.status=status;
+  try {
+    var realOrders=orders.filter(function(x){return x.preview_only && (x.order_code||"").indexOf("SAMPLE-")!==0;});
+    var sampleStates={};
+    orders.filter(function(x){return (x.order_code||"").indexOf("SAMPLE-")===0;}).forEach(function(x){sampleStates[x.order_code]=x.status;});
+    localStorage.setItem("petter_preview_orders",JSON.stringify(realOrders));
+    localStorage.setItem("petter_demo_sample_statuses",JSON.stringify(sampleStates));
+  } catch(e) {}
+  render();
+  if(active) openDetail(localOrder);
+  return;
+ }
+ var b=await sb.from("petter_orders").update({status:status}).eq("id",id).select("*").single();
  if(b.error){alert("Could not update order: "+b.error.message);return;}
  var i=orders.findIndex(function(o){return o.id===id;});if(i>=0)orders[i]=b.data;render();if(active&&active.id===id)openDetail(b.data);
 }
 async function loadOrders(){
- if(demo){orders=samples.slice();render();return;}
+ if(demo){
+  var saved=[], sampleStates={};
+  try {
+    saved=JSON.parse(localStorage.getItem("petter_preview_orders")||"[]");
+    if(!Array.isArray(saved)) saved=[];
+    sampleStates=JSON.parse(localStorage.getItem("petter_demo_sample_statuses")||"{}")||{};
+  } catch(e) { saved=[]; sampleStates={}; }
+  orders=saved.concat(samples.map(function(o){return Object.assign({},o,{status:sampleStates[o.order_code]||o.status});}));
+  render(); return;
+ }
  var r=await sb.from("petter_orders").select("*").order("created_at",{ascending:false}).limit(500);
  if(r.error){$("backendNotice").textContent="Connected, but orders could not be loaded. Check the dedicated schema, Data API exposure and admin RLS policies. "+r.error.message;$("backendNotice").classList.add("warn");return;}
  orders=r.data||[];render();$("backendNotice").textContent="Live order service connected. New customer requests will appear here. Payments are not collected by this preview.";
@@ -146,14 +172,17 @@ $("refreshBtn").addEventListener("click",loadOrders);
 $("searchBox").addEventListener("input",render);$("statusFilter").addEventListener("change",render);$("dateFilter").addEventListener("change",render);
 $("detailClose").addEventListener("click",closeDetail);$("drawerBackdrop").addEventListener("click",closeDetail);
 $("exportBtn").addEventListener("click",function(){
- if(demo){alert("CSV export is disabled for sample preview records. Connect the live Petter.Co project first.");return;}
+ 
  var headers=["order_code","customer_name","customer_phone","customer_email","delivery_date","delivery_slot","delivery_address","total_reference","status","created_at"];
  var csv=[headers.join(",")].concat(orders.map(function(o){return headers.map(function(k){var v=o[k]===null||o[k]===undefined?"":String(o[k]);return '"'+v.replace(/"/g,'""')+'"';}).join(",");}));
  var blob=new Blob([csv.join("\r\n")],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="petter-co-orders.csv";a.click();URL.revokeObjectURL(url);
 });
 if(!configured){
- $("connectionState").textContent="Preview · offline";$("loginNotice").textContent="Safe preview mode. Sample orders below are not real customer orders and cannot be edited.";
- $("loginBtn").disabled=true;showLogin(true);orders=samples.slice();$("dashboard").classList.remove("dashboard-hidden");render();
+ $("connectionState").textContent="Demo preview · local only";
+ $("loginPanel").classList.add("login-hidden");
+ $("dashboard").classList.remove("dashboard-hidden");
+ $("logoutBtn").classList.add("login-hidden");
+ loadOrders();
 }else{
  $("backendNotice").textContent="Petter.Co order service configured. Sign in with an account carrying app_metadata.role = petter_admin.";
  $("loginNotice").textContent="Sign in with the Petter.Co admin account. Access is checked both here and by database Row Level Security.";
